@@ -1346,7 +1346,7 @@ en:
         events: Events
         invoices: Invoices
         event_participations: Teilnehmende von Anlässen
-        mailing_lists: Abonnent/-innen von Mailinglisten
+        mailing_lists: Abonnenten von Mailinglisten
         cors_origins: Hosts with API access
 
       calendar:

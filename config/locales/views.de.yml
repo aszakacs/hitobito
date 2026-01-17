@@ -420,8 +420,8 @@ de:
       prio_buttons:
         national_waitinglist: "nationale Warteliste"
       index:
-        assigned_participants: "Zugeteilte Teilnehmende"
-        add_participant: Teilnehmer/-in hinzufügen
+        assigned_participants: "Zugeteilte Teilnehmer"
+        add_participant: Teilnehmer hinzufügen
       waiting_list_link:
         title_active: "Entfernen von der Warteliste"
         title_inactive: "Hinzufügen zur Warteliste"
@@ -441,7 +441,7 @@ de:
       form:
         help_minimum_age: "Jahre (Jahrgang am ersten Kursdatum massgebend)"
         qualifications:
-          for_participants: "Qualifikationen für Teilnehmende"
+          for_participants: "Qualifikationen für Teilnehmer"
           for_leaders: "Qualifikationen für Leitende"
       precondition_fields:
         add_precondition_grouping: "+ Vorbedingungen hinzufügen"
@@ -619,7 +619,7 @@ de:
     actions_show:
       copy_share_link: Direktlink kopieren
     application_fields:
-      caption_signature: Teilnehmer/-innen müssen die Anmeldung unterschreiben
+      caption_signature: Teilnehmer müssen die Anmeldung unterschreiben
       caption_signature_confirmation: Anmeldung muss durch eine Zweitunterschrift bestätigt werden
       signature_confirmation_text_default: Erziehungsberechtigte Person (bei Minderjährigen)
     attachments:
@@ -638,19 +638,19 @@ de:
         explanation: "%{person} wurde zu diesem Anlass eingeladen und wurde abgemeldet."
     form:
       caption_external_applications: "Externe können sich für diesen Anlass anmelden."
-      caption_prioritization: "Teilnehmende können bei der Anmeldung zwei weitere Kurse als Alternativen angeben."
-      caption_requires_approval: "Der/Die Gruppenleiter/-in wird informiert und muss die Anmeldung bestätigen."
-      caption_participations_visible: "Teilnehmende können sich gegenseitig in der Teilnehmerliste sehen."
+      caption_prioritization: "Teilnehmer können bei der Anmeldung zwei weitere Kurse als Alternativen angeben."
+      caption_requires_approval: "Der Gruppenleiter wird informiert und muss die Anmeldung bestätigen."
+      caption_participations_visible: "Teilnehmer können sich gegenseitig in der Teilnehmerliste sehen."
       times_are_optional: Uhrzeiten sind optional
       explain_application_questions: Hier kannst du weitere Angaben für die Anmeldung verlangen.
       explain_choices: Leer lassen für Freitextantwort, eine oder mehrere Antwortmöglichkeiten (mit Komma getrennt) für Auswahl.
       explain_admin_questions:
-        Hier kannst du weitere Angaben pro Teilnehmer/-in definieren,
+        Hier kannst du weitere Angaben pro Teilnehmer definieren,
         welche nur für die Anlassverwaltung verwendet werden.
       explain_contact_attrs:
         Hier kannst du wählen, welche Kontaktangaben bei der Anmeldung
         abgefragt werden sollen.
-      caption_applications_cancelable: Teilnehmende können sich selbst abmelden.
+      caption_applications_cancelable: Teilnehmer können sich selbst abmelden.
       caption_display_booking_info: Die Anzahl Anmeldungen/Plätze ist auf der Kursliste für alle sichtbar.
       caption_automatic_assignment:
         Anmeldungen werden automatisch zugeteilt, sofern noch freie
@@ -685,7 +685,7 @@ de:
       title_event/course: Kurs erstellen
     preconditions: "Erforderliche Qualifikationen"
     tabs:
-      participants: "Teilnehmende"
+      participants: "Teilnehmer"
     export_enqueued: "Export wird im Hintergrund gestartet und nach Fertigstellung heruntergeladen."
 
   event/applications:
@@ -804,7 +804,7 @@ de:
     predefined_filters:
       all: Alle Personen
       teamers: Leitungsteam
-      participants: Teilnehmende
+      participants: Teilnehmer
 
   full_text:
     index:
@@ -1231,7 +1231,7 @@ de:
       caption_main_email_with_preferred_labels: "Versand auch an Haupt E-Mail Adresse"
       caption_subscribable: "Abonnenten dürfen sich selbst an-/abmelden"
       caption_subscribers_may_post: "Abonnenten dürfen auf die Mailingliste schreiben"
-      caption_anyone_may_post: "Beliebige Absender/-innen dürfen auf die Mailingliste schreiben"
+      caption_anyone_may_post: "Beliebige Absender dürfen auf die Mailingliste schreiben"
       caption_delivery_report: "E-Mail mit Bestätigung an Absender schicken"
       help_preferred_labels: "E-Mails werden falls vorhanden, nur an E-Mailadressen mit dieser Bezeichnung verschickt. Dabei werden auch E-Mail Adressen verwendet, die nicht als Versand-Adresse markiert sind."
       help_mailchimp_sync: "Abonnenten können an die MailChimp-Liste exportiert werden. Diese Aktion überschreibt die MailChimp-Liste und bestehende Kontakte werden gelöscht."
@@ -1325,8 +1325,8 @@ de:
     subscribers_must_opt_in: "Abonnenten müssen sich <strong>selbst</strong> an/abmelden"
     subscribers_may_post: "Abonnenten dürfen auf die Mailingliste schreiben"
     subscribers_may_not_post: "Abonnenten dürfen <strong>nicht</strong> auf die Mailingliste schreiben"
-    anyone_may_post: "Beliebige Absender/-innen dürfen auf die Mailingliste schreiben"
-    anyone_may_not_post: "Beliebige Absender/-innen dürfen <strong>nicht</strong> auf die Mailingliste schreiben"
+    anyone_may_post: "Beliebige Absender dürfen auf die Mailingliste schreiben"
+    anyone_may_not_post: "Beliebige Absender dürfen <strong>nicht</strong> auf die Mailingliste schreiben"
     delivery_report: "Absender erhalten ein E-Mail als Versandbestätigung"
     no_delivery_report: "Absender erhalten kein E-Mail als Versandbestätigung"
 
@@ -1751,7 +1751,7 @@ de:
       history: Verlauf
       log: Log
       security_tools: Sicherheit
-      colleagues: Mitarbeiter/-innen
+      colleagues: Mitarbeiter
       invoices: Rechnungen
       subscriptions: Abos
 
@@ -2059,7 +2059,7 @@ de:
         no_permission: ""
       # Add translations for specific role types like this:
       # leader:
-      #   text: Bist du sicher, dass du als Leiter/-in austreten möchtest?
+      #   text: Bist du sicher, dass du als Leiter austreten möchtest?
       # group/bottom_layer/member:
       #   text: Bist du sicher, dass du als Mitglied austreten möchtest?
     main_person_text: "Der Austritt erfolgt für: %{person}"
@@ -2173,7 +2173,7 @@ de:
 
     exclude_person:
       form:
-        exclude_subscriber: "Abonnent/-in ausschliessen"
+        exclude_subscriber: "Abonnent ausschliessen"
 
     filter:
       show:
@@ -2201,7 +2201,7 @@ de:
 
   subscriber/exclude_person:
     success: "%{subscriber} wurde erfolgreich ausgeschlossen"
-    failure: "%{subscriber} ist nicht Abonnent/-in"
+    failure: "%{subscriber} ist nicht Abonnent"
 
   sheet/person/csv_import:
     title: "Personen über CSV importieren"

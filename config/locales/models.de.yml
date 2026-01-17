@@ -274,17 +274,17 @@ de:
         one: Küche
         other: Küche
       event/role/helper:
-        one: Helfer/-in
-        other: Helfer/-innen
+        one: Helfer
+        other: Helfer
       event/role/participant:
-        one: Teilnehmer/-in
-        other: Teilnehmer/-innen
+        one: Teilnehmer
+        other: Teilnehmer
       event/role/treasurer:
         one: Kassier
         other: Kassiere
       event/role/speaker:
-        one: Referent/-in
-        other: Referent/-innen
+        one: Referent
+        other: Referenten
       event/date:
         one: Datum
         other: Daten
@@ -667,7 +667,7 @@ de:
         questions: Fragen
         kind_id: Art
         teamer_count: Anzahl Leitungsteam
-        participant_count: Anzahl Teilnehmende
+        participant_count: Anzahl Teilnehmer
         applicant_count: Anzahl Anmeldungen
         applications_cancelable: Abmeldung
         display_booking_info: Anzeige Anmeldestand
@@ -753,7 +753,7 @@ de:
         visibilities:
           _nil: Unsichtbar
           team: Nur für Leitungsteam sichtbar
-          participants: Für Leitungsteam und Teilnehmende sichtbar
+          participants: Für Leitungsteam und Teilnehmer sichtbar
           global: Global sichtbar
 
       event/course:
@@ -1350,8 +1350,8 @@ de:
         groups: Gruppen
         events: Anlässe
         invoices: Rechnungen
-        event_participations: Teilnehmende von Anlässen
-        mailing_lists: Abonnent/-innen von Mailinglisten
+        event_participations: Teilnehmer von Anlässen
+        mailing_lists: Abonnenten von Mailinglisten
         cors_origins: Hosts mit API-Zugriff
 
       calendar:

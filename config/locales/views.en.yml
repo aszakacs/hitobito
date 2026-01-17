@@ -642,7 +642,7 @@ en:
       explain_application_questions: Here you can request further information for the application.
       explain_choices: Leave blank for free text answer, one or more answer choices (comma separated) for selection.
       explain_admin_questions:
-        Hier kannst du weitere Angaben pro Teilnehmer/-in definieren, welche nur für die Anlassverwaltung verwendet werden.
+        Hier kannst du weitere Angaben pro Teilnehmer definieren, welche nur für die Anlassverwaltung verwendet werden.
       explain_contact_attrs:
         Here you can choose which contact details should be requested during registration.
       caption_applications_cancelable: Participants can cancel their registration.
@@ -2020,7 +2020,7 @@ en:
         no_permission: ""
       # Add translations for specific role types like this:
       # leader:
-      #   text: Bist du sicher, dass du als Leiter/-in austreten möchtest?
+      #   text: Bist du sicher, dass du als Leiter austreten möchtest?
       # group/bottom_layer/member:
       #   text: Bist du sicher, dass du als Mitglied austreten möchtest?
     main_person_text: "Der Austritt erfolgt für: %{person}"
